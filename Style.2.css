@@ -87,8 +87,9 @@ body {
 }
 
 .profile-pic {
-  width: 250px;
-  height: 300px;
+  width: 250px !important;
+  height: 300px !important;
+  object-fit: cover;
   border: 3px solid #C99F98;
   border-radius: 6px;
 }
