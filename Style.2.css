@@ -1,0 +1,318 @@
+/* universal selector (commented out)
+* {
+  margin: 0;
+  padding: 0;
+}
+*/
+
+body {
+  background-color: #F3E8DC; /* Warm Cream */
+  color: #281719; /* Espresso */
+  font-family: Georgia, serif;
+  margin: 0;
+  padding: 0;
+}
+
+.clear {
+  clear: both;
+}
+
+/* 1. navbar */
+.navbar {
+  padding: 20px 60px;
+  border-bottom: 1px solid #C99F98; /* Dusty Rose */
+}
+
+.logo {
+  float: left;
+  color: #4B101D; /* Deep Burgundy */
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.navlinks {
+  float: right;
+  font-family: Arial, sans-serif;
+}
+
+.navlinks a {
+  color: #281719;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 14px;
+}
+
+.navlinks a.active,
+.navlinks a:hover {
+  color: #4B101D;
+  font-weight: bold;
+}
+
+/* 2. hero section */
+.hero {
+  padding: 50px 60px;
+}
+
+.hero-left {
+  float: left;
+  width: 55%;
+  margin-top: 20px;
+}
+
+.hello {
+  font-size: 20px;
+  color: #4B101D;
+  margin-bottom: 5px;
+}
+
+.myname {
+  font-size: 40px;
+  color: #4B101D;
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+.bio-small {
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  color: #281719;
+  margin-bottom: 22px;
+  width: 85%;
+}
+
+.hero-right {
+  float: right;
+  width: 40%;
+  text-align: center;
+}
+
+.profile-pic {
+  width: 250px;
+  height: 300px;
+  border: 3px solid #C99F98;
+  border-radius: 6px;
+}
+
+/* buttons */
+.btn-burgundy {
+  display: inline-block;
+  background-color: #4B101D;
+  color: #FFFFFF;
+  font-family: Arial, sans-serif;
+  padding: 10px 20px;
+  border: 2px solid #4B101D;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 14px;
+  margin-right: 10px;
+}
+
+.btn-burgundy:hover {
+  background-color: #281719;
+  border-color: #281719;
+  cursor: pointer;
+}
+
+.btn-outline {
+  display: inline-block;
+  background-color: transparent;
+  color: #4B101D;
+  font-family: Arial, sans-serif;
+  padding: 10px 20px;
+  border: 2px solid #4B101D;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.btn-outline:hover {
+  background-color: #C99F98;
+  color: #281719;
+  cursor: pointer;
+}
+
+/* common sections */
+.section {
+  padding: 35px 60px;
+}
+
+.title {
+  color: #4B101D;
+  font-size: 26px;
+  margin-bottom: 15px;
+}
+
+.desc {
+  font-family: Arial, sans-serif;
+  color: #281719;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.burgundy-txt {
+  color: #4B101D;
+}
+
+/* 3. personal detail cards under about me */
+.detail-grid {
+  margin-top: 10px;
+}
+
+.detail-card {
+  display: inline-block;
+  width: 21%;
+  min-height: 110px;
+  background-color: #FFFFFF;
+  border: 1px solid #C99F98;
+  border-radius: 8px;
+  padding: 16px;
+  margin-right: 14px;
+  margin-bottom: 14px;
+  vertical-align: top;
+}
+
+/* 4. qualification table */
+.edu-table {
+  width: 100%;
+  background-color: #FFFFFF;
+  border-collapse: collapse;
+  border: 1px solid #C99F98;
+  font-family: Arial, sans-serif;
+}
+
+.edu-table th {
+  background-color: #4B101D;
+  color: #FFFFFF;
+  border: 1px solid #4B101D;
+  padding: 14px;
+  text-align: left;
+  font-size: 15px;
+}
+
+.edu-table td {
+  border: 1px solid #C99F98;
+  padding: 14px;
+  text-align: left;
+  font-size: 14px;
+}
+
+/* 5. interest boxes */
+.interest-box {
+  display: inline-block;
+  width: 27%;
+  height: 150px;
+  background-color: #FFFFFF;
+  padding: 20px;
+  margin-right: 15px;
+  margin-bottom: 18px;
+  border-radius: 6px;
+  text-align: center;
+  vertical-align: top;
+}
+
+.border-burgundy {
+  border: 2px solid #4B101D;
+}
+
+.border-rose {
+  border: 2px solid #C99F98;
+}
+
+.interest-box p {
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  color: #281719;
+}
+
+/* 6. featured projects */
+.project-card {
+  display: inline-block;
+  width: 27%;
+  background-color: #FFFFFF;
+  border: 1px solid #C99F98;
+  padding: 16px;
+  margin-right: 15px;
+  margin-bottom: 18px;
+  border-radius: 6px;
+  vertical-align: top;
+}
+
+.project-img {
+  width: 100%;
+  height: 140px;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+
+.project-card p {
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  color: #281719;
+  margin-bottom: 15px;
+}
+
+/* 7. contact section */
+.contact-left {
+  float: left;
+  width: 45%;
+}
+
+.socials {
+  color: #4B101D;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.contact-right {
+  float: right;
+  width: 50%;
+}
+
+.form-heading {
+  color: #4B101D;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.input-box {
+  display: block;
+  width: 90%;
+  background-color: #FFFFFF;
+  color: #281719;
+  font-family: Arial, sans-serif;
+  border: 1px solid #C99F98;
+  border-radius: 4px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.msg-box {
+  display: block;
+  width: 90%;
+  height: 80px;
+  background-color: #FFFFFF;
+  color: #281719;
+  font-family: Arial, sans-serif;
+  border: 1px solid #C99F98;
+  border-radius: 4px;
+  padding: 12px;
+  margin-bottom: 15px;
+}
+
+/* 8. footer */
+.footer {
+  padding: 25px 60px;
+  border-top: 1px solid #C99F98;
+  color: #281719;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+}
+
+.footer-left {
+  float: left;
+}
+
+.footer-right {
+  float: right;
+}
